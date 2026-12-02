@@ -89,6 +89,10 @@ img { max-width: 100%; }
 .section-heading { max-width: 770px; margin-bottom: 56px; }
 .section-heading h2 { margin: 0; font-size: clamp(2.3rem, 4.2vw, 4.1rem); line-height: 1.05; letter-spacing: -.05em; }
 .section-heading > p:last-child { max-width: 680px; color: var(--muted); font-size: 1.03rem; }
+#release-news { max-width: 78ch; }
+#release-news article + article { margin-top: 2rem; }
+#release-news li + li { margin-top: .65rem; }
+#release-news a { text-decoration: underline; text-underline-offset: .15em; }
 .standard-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .standard-card { position: relative; min-height: 470px; padding: 34px; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 16px; background: var(--white); box-shadow: 0 10px 40px rgba(7,26,51,.05); overflow: hidden; }
 .standard-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--blue); }
